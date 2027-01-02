@@ -2,7 +2,7 @@ name: Afvalkalender bijwerken
 
 on:
   schedule:
-    - cron: "17 4 * * 0" # elke zondag 04:17 UTC
+    - cron: "17 4 * * *" # elke dag 04:17 UTC
   workflow_dispatch: # handmatig starten via de knop 'Run workflow'
 
 permissions:
